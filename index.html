@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>All About PKH</title>
+<style>
+/* Tinggi tulisan Google yang dipotong. Naikkan kalau masih terlihat, kecilkan kalau atas aplikasi ikut terpotong. */
+:root{--banner:40px}
+@media(max-width:600px){:root{--banner:48px}}
+html,body{margin:0;height:100%;overflow:hidden;background:#0f172a}
+.bingkai{position:fixed;inset:0;overflow:hidden}
+iframe{position:absolute;left:0;top:calc(var(--banner) * -1);width:100%;height:calc(100% + var(--banner));border:0}
+</style>
+</head>
+<body>
+<div class="bingkai"><iframe id="app" allow="camera; geolocation; clipboard-write" title="All About PKH"></iframe></div>
+<script>
+var DASAR='https://script.google.com/macros/s/AKfycbysh6WJJVfw-_1lT37ZuugL928mF1xwTl4KJnJW0wUmldoGNj3lBnlsRS_wy5bhdNM6/exec';
+var FORM={kpm:1,monev:1,t4:1,disabilitas:1};
+var f=new URLSearchParams(location.search).get('f')||'';
+document.getElementById('app').src=FORM[f]?DASAR+'?form='+f:DASAR;
+</script>
+</body>
+</html>
